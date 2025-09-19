@@ -1,0 +1,44 @@
+var customer_ID_one = 1;
+customer_ID_one = 2;
+console.log(customer_ID_one);
+var customer_one_status = false;
+customer_one_status = true;
+console.log(customer_one_status);
+var customer_one = "12345";
+customer_one = "sahithi";
+console.log(customer_one);
+var customer_two = false;
+customer_two = "JOHN";
+console.log(customer_two);
+var customer_three = false;
+customer_three = "JOHN";
+console.log(customer_three);
+let checking_one = customer_two;
+console.log(checking_one);
+let checking_two = customer_three;
+console.log(checking_two);
+//Arrays
+var customerIDs = [1, 2, 3, 4];
+customerIDs.push(5); //1,2,3,4,5
+console.log(customerIDs);
+var customerNames = ["JOhn", "Roberrt"];
+customerNames.push("robert");
+console.log(customerNames);
+//readonly means you cann't modify the variable
+var MgrNames = ["JOhn", "Roberrt"];
+//MgrNames.push("robert");
+console.log(MgrNames);
+var Companames = ["Misard"];
+//Companames.push("TCS");
+console.log(Companames);
+// Define an object type
+let person;
+// Assign object values
+person = {
+    name: "Sahithi",
+    age: 22,
+    isStudent: true
+};
+console.log(`Name: ${person.name}`);
+console.log(`Age: ${person.age}`);
+console.log(`Student: ${person.isStudent}`);
