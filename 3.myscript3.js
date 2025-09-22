@@ -53,14 +53,4 @@ var obj3 = {
     "studentId": 1,
     "location": "ban"
 };
-const stud = { name: "sahithi",
-    age: 23,
-    city: "banglore"
-};
-//wthout destructing//
-const name1 = stud.name;
-const city1 = stud.city;
-//with destructing//
-const { name, city } = stud;
-console.log(name);
-console.log(city);
+console.log("studentID");

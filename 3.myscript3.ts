@@ -35,13 +35,13 @@ console.log(person.age)     //30
 
 //object destructuring
 // Example : 1
-var {cusname , age }     = person;
+var {cusname,age }     = person;
 console.log(cusname);
 console.log(age);
 
 var person1 = { cusname1: 'John', age1: 30 , loc1:"bengolore" };
 
-var {cusname1 , age1 , loc1}   = person1;
+var {cusname1,age1, loc1}   = person1;
 console.log(cusname1);
 console.log(age1);
 console.log(loc1);
@@ -76,18 +76,9 @@ var obj3:{studentId:number , location?:string}  = {
     "studentId" : 1,
     "location"  : "ban"
 }
+console.log("studentID");
 
 
 
 
-const stud={name:"sahithi",
-    age:23,
-    city:"banglore"
-};
-//wthout destructing//
-const name1=stud.name;
-const city1=stud.city;
-//with destructing//
-const{name,city}=stud;
-console.log(name);
-console.log(city);
+
